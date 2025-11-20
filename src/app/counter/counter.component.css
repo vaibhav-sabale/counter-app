@@ -1,0 +1,27 @@
+.box {
+
+  color: orange;
+  text-align: center;
+
+  margin-top: 20px;
+
+}
+
+button {
+  background-color: lightgray;
+  border-color: brown;
+
+  color: green;
+  padding: 8px 14px;
+
+  margin: 5px;
+
+  font-size: 18px;
+
+  cursor: pointer;
+
+}
+
+
+
+
